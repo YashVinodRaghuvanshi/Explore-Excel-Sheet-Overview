@@ -18,6 +18,19 @@ Instead of opening a full desktop spreadsheet application just to inspect data, 
 The application processes workbook data locally in the browser, helping users explore their spreadsheets without sending workbook contents to an application backend.
 
 ---
+## 👨‍💻 Project Ownership & Source Code
+
+This project was independently designed and developed by me, **Yash Vinod Raghuvanshi**.
+
+The application is publicly deployed so visitors and recruiters can explore and experience its functionality.
+
+**Regarding the source code:**
+- The project is an original implementation developed by me.
+- The complete source code is maintained in a private GitHub repository.
+- The public repository serves as a project showcase and provides access to the live application.
+- The source code is kept private to protect the project's implementation and intellectual property.
+
+I'm happy to walk through the architecture, technical decisions, implementation details, and development process during a technical discussion or interview.
 
 ## 🎯 The Problem
 
