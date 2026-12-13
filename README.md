@@ -18,6 +18,120 @@ Instead of opening a full desktop spreadsheet application just to inspect data, 
 The application processes workbook data locally in the browser, helping users explore their spreadsheets without sending workbook contents to an application backend.
 
 ---
+
+## 🖥️ Application Preview
+
+ExploreExcelSheet provides a clean, interactive workspace for exploring Excel workbooks directly in your browser. Here are some screenshots showcasing its key features and capabilities.
+
+### 📂 1. Upload & Workbook Interface
+
+**Upload Excel Workbook**
+
+Select and import `.xls` or `.xlsx` files from your device to start exploring spreadsheet data without installing desktop software.
+
+![Upload Page](./Upload%20Page.jpg)
+
+**Uploaded Workbook Overview**
+
+After importing a workbook, access its available sheets and begin exploring the spreadsheet through the application interface.
+
+![Uploaded File Page](./Uploaded%20File%20Page.jpg)
+
+### 📊 2. Spreadsheet Viewer & Navigation
+
+**Interactive Spreadsheet Viewer**
+
+View workbook data in a structured table with an easy-to-use interface for navigating records and exploring spreadsheet contents.
+
+![View Data Page](./View%20Data%20Page.jpg)
+
+**Dynamic Pagination**
+
+Navigate through large datasets using pagination and control how many records are displayed on each page.
+
+![Dynamic Pagination](./Dynamic%20Pagination.jpg)
+
+### 🔍 3. Search & Advanced Filtering
+
+**Search Across All Columns**
+
+Quickly find relevant records by searching across spreadsheet columns instead of manually scanning through rows.
+
+![Searching Across All Columns](./SearchingWIthAllColumns.jpg)
+
+**Advanced Filtering**
+
+Build custom filter conditions to narrow down records and find exactly the information you're looking for.
+
+![Advanced Filtering](./AdvancedFilter2.jpg)
+
+**Advanced Filter Interface**
+
+Use a dedicated filtering interface to configure conditions for text, numeric, and date-based values with AND / OR logic.
+
+![Advanced Filter UI](./AdvancedUiFilter.jpg)
+
+### ⚙️ 4. Column Management & Organization
+
+**Hide & Show Columns**
+
+Hide unnecessary columns to reduce visual clutter and focus on the information that matters.
+
+![Hide and Show Columns](./HideShowColumns.jpg)
+
+**Reorder Columns with Drag and Drop**
+
+Customize your spreadsheet layout by dragging columns into your preferred order.
+
+![Reorder Columns](./Reorder%20by%20draging%20columns.jpg)
+
+**Lock Multiple Columns**
+
+Keep important columns visible while scrolling horizontally through wider spreadsheets, making it easier to maintain context.
+
+![Lock Multiple Columns](./LockMultipleColumns.jpg)
+
+**Sort Spreadsheet Data**
+
+Sort records using individual columns to organize information and make data exploration easier.
+
+![Single Column Sorting](./SortingSingleColumns.jpg)
+
+### 📋 5. Row Selection & Data Inspection
+
+**Select Multiple Rows**
+
+Select individual or multiple records to work with specific portions of your spreadsheet data.
+
+![View Selected Rows](./View%20Selected%20Rows.jpg)
+
+**Save Selected Rows**
+
+Preserve selected records within the workspace so you can access the information you're interested in.
+
+![Save Selected Rows](./Save%20Select%20Rows.jpg)
+
+**Inspect Individual Row Details**
+
+Open a dedicated row details view to inspect individual records without losing the overall spreadsheet context.
+
+![View Specific Row](./View%20Specific%20Row%20in%20Viewer.jpg)
+
+### 💾 6. Workspace Export
+
+**Export Workspace by Sheet**
+
+Export your workspace for specific worksheets or all available worksheets, giving you flexibility over what you want to preserve.
+
+![Export Workspace](./ExportWorkspaceForSpecificSheetsOrAllSheet.jpg)
+
+### 🧩 7. Unstructured Spreadsheet Handling
+
+**Notified Workbooks Without Column Headers**
+
+Rejects spreadsheets that do not contain predefined column headers.
+
+![Handling Files Without Columns](./IfFileColumnNotExistThenShowsThis.jpg)
 ## 👨‍💻 Project Ownership & Source Code
 
 This project was independently designed and developed by me, **Yash Vinod Raghuvanshi**.
@@ -94,18 +208,6 @@ The focus is on usability, data navigation, and local-first processing.
 
 ---
 
-## 🖥️ Application Preview
-
-<p align="center">
-  <img src="public/images/exploreexcel-workspace.PNG" alt="ExploreExcelSheet workspace showing the spreadsheet viewer" width="100%" />
-</p>
-
-<p align="center">
-  <i>ExploreExcelSheet — Interactive spreadsheet exploration workspace.</i>
-</p>
-
----
-
 ## 🛠️ Technology Stack
 
 | Category | Technologies |
@@ -143,57 +245,6 @@ ExploreExcelSheet follows a browser-based processing workflow.
 6. **Persist local state:** IndexedDB stores supported workspace data so it can be restored later.
 
 The application is designed around local processing rather than sending workbook contents to a remote application server.
-
----
-
-## 🚀 Getting Started
-
-Want to explore the source code or run the application locally?
-
-### Prerequisites
-
-- Node.js
-- npm
-
-### Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/YashVinodRaghuvanshi/ContentViewer.UI.Core.git
-```
-
-Navigate into the project:
-
-```bash
-cd ContentViewer.UI.Core
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the development server:
-
-```bash
-npm run dev
-```
-
-Open the local URL provided by Vite in your browser.
-
-### Production Build
-
-```bash
-npm run build
-```
-
-To preview the production build locally:
-
-```bash
-npm run preview
-```
 
 ---
 
